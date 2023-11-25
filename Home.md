@@ -1,0 +1,1 @@
+This is the wiki for a social music rating app.
